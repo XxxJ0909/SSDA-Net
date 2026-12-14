@@ -32,8 +32,6 @@ SD-CSCD is a remote sensing change detection dataset composed of bi-temporal ima
 
 The link of Google griver:[https://drive.google.com/file/d/1c914-34fuf8vmwMwK0ZrsO_KytwyM1QS/view?usp=drive_link](https://drive.google.com/file/d/1xFNg1B1GYGsF8O3IZGe30S4lSkvZxTfX/view?usp=drive_link)
 
-The dataset is avaliable at：[https://pan.baidu.com/s/1kfJ6DDhKGRRwdr2AjvvDgg?pwd=2358](https://pan.baidu.com/s/13r72NuS3X_BNVmaNb6bfag?pwd=2358)
-
-
+The dataset is avaliable at：https://pan.baidu.com/s/13r72NuS3X_BNVmaNb6bfag?pwd=2358
 
 
